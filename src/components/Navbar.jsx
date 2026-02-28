@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 
+
 function Navbar ()  {
   return (
     <>
@@ -14,6 +15,9 @@ function Navbar ()  {
           </li>
            <li>
             <Link to="/cart">Cart</Link>
+          </li>
+            <li>
+            <Link to="/shop">Shop</Link>
           </li>
         </ul>
       </nav>
