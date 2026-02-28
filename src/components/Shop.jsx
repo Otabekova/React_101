@@ -2,7 +2,7 @@
 const data = [
     {
     model: "iPhone 12",
-    color: "white",
+    color: "black",
     price: "$599",
     image: "https://static.eldorado.ru/img1/p/b2/619084000.jpg"
     },
@@ -25,7 +25,7 @@ const data = [
     model: "iPhone 16 Pro",
     color: "white",
     price: "$1099",
-     image: "https://avatars.mds.yandex.net/get-mpic/4866824/2a00000192b9fa86ce1c6a042bee8cac8e2c/orig"
+     image: "https://glasscase63.ru/upload/iblock/524/wpimb5q60z1sjgph186ib3pxiwwtxoiv.jpg"
     },
 ]
 function Shop  () {
